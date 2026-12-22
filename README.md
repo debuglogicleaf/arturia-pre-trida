@@ -62,3 +62,4 @@ Set Output to compensate for Input from the very first session. New users crank 
 Arturia Pre Trida is a trademark of Arturia. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behavior may differ between plugin versions and host applications.
 
 <!-- m:09f4402989 -->
+
